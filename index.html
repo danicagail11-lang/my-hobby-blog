@@ -4,28 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Hobby Playing Video Games</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Poppins:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+    <header class="site-header">
         <h1>Welcome to My Hobby Website</h1>
         <p> By Danica Gail Trinquite, ITE 10 - BRCS1</p>
     </header>
 
-    <nav>
+    <nav class="site-nav">
         <h2> Table of Contents</h2>
         <ul>
             <li><a href="#introduction">Introduction</a></li>
             <li><a href="#genshin-impact">Genshin Impact</a></li>
             <li><a href="#valorant">Valorant</a></li>
             <li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#author">Author</a></li>
         </ul>
     </nav>
 
-    <main>
-        <article>
+    <main class="site-main">
+        <article class="page-content">
 
-            <section id="introduction">
+            <section id="introduction" class="content-section text-box">
                 <h2>Introduction</h2>
                 
                 <p>
@@ -34,7 +37,7 @@
                 </p>
             </section>
 
-            <section id="genshin-impact">
+            <section id="genshin-impact" class="content-section">
                 <h2>Genshin Impact</h2> 
 
                 <p>
@@ -42,10 +45,10 @@
 
                 </p>
 
-                <figure>
+                <figure class="photo">
                     <img src="images/genshin-mondstadt.png"
                         alt="A beautiful view of Mondstadt in Genshin Impact" width="500">
-                    <figcaption>
+                    <figcaption class="photo-caption">
                         A beautiful view of Mondstadt, showing its peaceful scenery, green landscapes, and the Traveler overlooking the city. 
                     </figcaption>
                 </figure>
@@ -55,17 +58,17 @@
 
                 </p>
 
-                <figure>
+                <figure class="photo">
                     <img src="images/genshin-gameplay.png"
                         alt="A multiplayer moment in Genshin Impact" width="500">
-                    <figcaption>
+                    <figcaption class="photo-caption">
                         A fun multiplayer moment in Genshin Impact, where my friend and I explore the world and enjoy playing together. Screenshot by Danica Gail Trinquite, featuring Shekinah Rapha D. Villamor.
 
                     </figcaption>
                 </figure>
             </section>
 
-            <section id="valorant">
+            <section id="valorant" class="content-section">
                 <h2>Valorant</h2>
 
                 <p>
@@ -78,16 +81,16 @@
 
                 </p>
 
-                <figure>
+                <figure class="photo">
                     <img src="images/adadadaw.png"
                         alt="A valorant match during a gameplay" width="500">
-                    <figcaption>
+                    <figcaption class="photo-caption">
                         A fun Valorant match where I get to enjoy competitive gameplay, interact with teammates, and experience the excitement of every round. Screenshot by Danica Gail Trinquite.
                     </figcaption>
                 </figure>
             </section>
 
-            <section id="conclusion">
+            <section id="conclusion" class="content-section">
                 <h2>Conclusion</h2>
 
                 <p>
@@ -105,9 +108,30 @@
         </article>
     </main>
 
-    <footer>
-        <p>Written by: Danica Gail Trinquite</p>
-        <p>ITE 10 - BRCS1</p>
+    <footer class="site-footer" id="author">
+        <div class="author-icon">
+            <span></span>
+        </div>
+
+        <div class="author-content">
+            <h2>✦ AUTHOR ✦</h2>
+
+            <p>
+                Written By: Danica Gail Trinquite
+            </p>
+
+            <p>
+                Section & Subject: ITE 10 - BRCS1
+
+            </p>
+
+            <p class="author-intro">
+                 Hi! I'm Danica, a student who loves playing video games,
+            especially Genshin Impact and Valorant. I enjoy exploring
+            game worlds, discovering stories, and playing with friends
+            during my free time.
+            </p>
+        </div>
     </footer>
 
 
